@@ -15,3 +15,5 @@
 *.obj linguist-generated=false
 *.obj linguist-documentation=false
 *.obj linguist-detectable=true
+# Unity window layouts, not Wolfram Language tests
+*.wlt linguist-vendored
